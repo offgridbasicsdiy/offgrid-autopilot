@@ -46,7 +46,7 @@ jobs:
     env:
       HF_HOME: ${{ github.workspace }}/.hf   # image model cache (inside the workspace so it can be cached; never committed)
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Decide what to make today
         id: prod
@@ -64,7 +64,7 @@ jobs:
           echo "product=$P" >> "$GITHUB_OUTPUT"
           echo "Making: $P"
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -82,7 +82,7 @@ jobs:
         run: pip install -r requirements-fallback.txt
 
       - name: Cache fallback voice model
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/piper
           key: piper-voice-v1
@@ -98,7 +98,7 @@ jobs:
       - name: Restore the image model cache (Shorts)
         id: hfcache
         if: steps.prod.outputs.product == 'short' && inputs.images != 'fallback'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .hf
           key: hf-sd-turbo-taesd-v1
@@ -113,7 +113,7 @@ jobs:
       - name: Save the image model cache (Shorts)
         if: steps.prod.outputs.product == 'short' && inputs.images != 'fallback' && steps.hfcache.outputs.cache-hit != 'true' && hashFiles('.hf/hub/models--stabilityai--sd-turbo/refs/main') != ''
         continue-on-error: true
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .hf
           key: hf-sd-turbo-taesd-v1
@@ -155,7 +155,7 @@ jobs:
 
       - name: Keep the video files for 7 days
         if: always() && hashFiles('out/artifact/final.mp4') != ''
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: offgrid-${{ steps.prod.outputs.product }}-${{ github.run_number }}
           path: out/artifact/
