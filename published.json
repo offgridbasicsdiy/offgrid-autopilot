@@ -1,0 +1,11 @@
+{
+  "playlists": {},
+  "videos": [
+    {"series_number": 1, "series_name": "Water Without the Grid", "episode": 1, "title": "Rain Barrels 3 Ways", "video_id": "Qw1eo-9fsRg", "url": "https://youtu.be/Qw1eo-9fsRg", "published": "2026-12", "by": "manual"},
+    {"series_number": 1, "series_name": "Water Without the Grid", "episode": 2, "title": "How Much Water Can Your Roof Catch?", "video_id": "Yv7Ny0PL0dM", "url": "https://youtu.be/Yv7Ny0PL0dM", "published": "2026-12", "by": "manual"},
+    {"series_number": 1, "series_name": "Water Without the Grid", "episode": 3, "title": "First-Flush Diverters 3 Ways", "video_id": "zyBpTC0mfj4", "url": "https://youtu.be/zyBpTC0mfj4", "published": "2026-12", "by": "manual"},
+    {"series_number": 1, "series_name": "Water Without the Grid", "episode": 4, "title": "Clean Drinking Water From Rain: 3 Filters Compared", "video_id": "yaefTziazR4", "url": "https://youtu.be/yaefTziazR4", "published": "2026-12", "by": "manual"},
+    {"series_number": 1, "series_name": "Water Without the Grid", "episode": 5, "title": "Winterize Your Rain Barrel System 3 Ways", "video_id": "LGYq7oJ1YOQ", "url": "https://youtu.be/LGYq7oJ1YOQ", "published": "2026-12-03", "by": "manual"},
+    {"series_number": 2, "series_name": "Power Without the Grid", "episode": 1, "title": "Solar Backup Power 3 Ways: $259 vs $600 vs $919 Setups", "video_id": "mIRwAQBhyeI", "url": "https://youtu.be/mIRwAQBhyeI", "published": "2026-12", "by": "manual"}
+  ]
+}

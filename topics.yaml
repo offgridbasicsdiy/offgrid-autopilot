@@ -1,0 +1,54 @@
+# Episode queue. The app takes the FIRST item, makes the video, posts it, and removes it from this list.
+# Add, remove or reorder items here any time (pencil icon on GitHub). When the list is empty the app
+# plans a brand-new 5-episode series on its own and appends it.
+current_series:
+  number: 2
+  name: Power Without the Grid
+  playlist_title: Power Without the Grid
+queue:
+  - series_number: 2
+    series_name: Power Without the Grid
+    episode: 2
+    title_hint: "How Much Solar Do You Need? 3 Ways to Size It"
+    brief: >-
+      Three ways to size a solar setup: (1) add up appliance labels (watts x hours),
+      (2) measure real use with a plug-in watt meter for a few days, (3) work from the
+      electric bill (kWh per month / 30). Worked example for a fridge, lights, phones,
+      router and a CPAP; turn daily watt-hours into panel watts (divide by peak sun hours
+      and ~0.75 losses) and battery size (days of backup, usable depth of discharge).
+      Note winter sun is lower in the High Plains.
+    next_hint: "Batteries compared: lead-acid vs AGM vs LiFePO4"
+  - series_number: 2
+    series_name: Power Without the Grid
+    episode: 3
+    title_hint: "Solar Batteries Compared: Lead-Acid vs AGM vs LiFePO4"
+    brief: >-
+      Flooded lead-acid vs AGM vs LiFePO4: cost, usable capacity (depth of discharge),
+      cost per usable kWh, cycle life, weight, maintenance (watering flooded cells, venting),
+      cold-weather care (LiFePO4 must not charge below freezing unless self-heated), charger
+      settings. Safety: fuse at the battery, ventilate flooded batteries (hydrogen), gloves
+      and eye protection.
+    next_hint: "Mounting panels 3 ways"
+  - series_number: 2
+    series_name: Power Without the Grid
+    episode: 4
+    title_hint: "Mounting Solar Panels 3 Ways (incl. a DIY Steel Tilt Frame)"
+    brief: >-
+      Ground rack (kit), roof mount (rails and flashed L-feet), and a DIY welded or bolted
+      steel tilt frame with an adjustable angle (cut list with exact lengths, tilt angle
+      roughly equal to latitude, steeper in winter). Wind loads, anchoring, grounding the
+      frame. Safety: call 811 before digging, ladder and roof fall safety, permits and HOA
+      rules, roof warranty.
+    next_hint: "Winter and outage power finale"
+  - series_number: 2
+    series_name: Power Without the Grid
+    episode: 5
+    title_hint: "Winter + Outage Power: 3 Ways to Keep the Fridge, Furnace and Lights On"
+    brief: >-
+      Series finale. Keeping a fridge, a gas furnace blower and lights running in a winter
+      outage three ways: power station plus panels, a DIY battery bank with inverter, and a
+      generator or hybrid with a professionally installed transfer switch or interlock.
+      Snow on panels, short winter days, battery cold care. Safety: never backfeed, carbon
+      monoxide (generators outdoors, far from windows, CO alarms), fuse every battery,
+      electrician for house wiring.
+    next_hint: "a brand-new series"

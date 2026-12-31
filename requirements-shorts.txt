@@ -1,0 +1,9 @@
+# Shorts image model (CPU only, all free/open source). Install torch FIRST from the CPU-only index (small, no GPU libraries):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements-shorts.txt
+# Tested Dec 30 2026 with the versions in comments. If these fail to install, Shorts still post with code-drawn pictures.
+diffusers>=0.30        # 0.44.0
+transformers>=4.44     # 5.27.1
+accelerate>=0.33       # 1.16.0
+safetensors>=0.4       # 0.8.0
+huggingface_hub>=0.24  # 2.9.0

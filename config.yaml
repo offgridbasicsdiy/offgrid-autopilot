@@ -1,0 +1,98 @@
+# Off-Grid Basics Autopilot settings. Edit this file on GitHub (pencil icon) to change behaviour.
+channel:
+  name: Off-Grid Basics
+  handle: "@offgridbasicsdiy"
+  channel_id: UCRMm5SUW7e9lhPBwBRumJAg
+  url: https://www.youtube.com/@offgridbasicsdiy
+  home_region: "the US High Plains (western Nebraska)"   # used for weather/cold-climate notes
+
+# false = upload PUBLIC right away (auto-post).
+# true  = upload PRIVATE with a scheduled publish 24 h later, so you can veto it in YouTube Studio.
+review_mode: false
+review_delay_hours: 24
+
+video:
+  min_minutes: 6        # QC: refuse to upload anything shorter
+  max_minutes: 12       # QC: refuse to upload anything longer
+  target_words: 1350    # ~9 minutes at the narration speed
+  loudness_lufs: -14
+  category_id: "26"     # Howto & Style
+  language: en
+  made_for_kids: false
+  synthetic_media: true # YouTube "altered or synthetic content" disclosure (AI voice)
+
+voice:
+  edge_voice: en-US-AndrewNeural
+  edge_rate: "-5%"
+  piper_voice: en_US-lessac-medium   # free offline fallback if edge-tts stops working
+
+gemini:
+  # Tried in order. If a name stops existing, the app asks Google which models are available and picks a Flash one.
+  script_models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemma-4-31b-it]
+  # Google Search grounding (live price checks). Free tier may refuse it; then prices are worded "about $X, check current price".
+  research_models: [gemini-2.5-flash-lite, gemini-3.5-flash-lite]
+  try_search_grounding: true
+  max_retries: 4
+  temperature: 0.7
+  # Safety cap shared by BOTH products (long videos + Shorts), counted per Google day in published.json.
+  # Normal use: 2-4 requests on a long-video day, 3-4 on a Short day (+1 when a new series / new Shorts ideas are planned).
+  daily_request_cap: 15
+
+photos:
+  order: [pexels, wikimedia, openverse]   # pexels needs PEXELS_API_KEY; the other two need no key
+
+series:
+  episodes_per_series: 5
+  covered_topics:           # the planner never repeats these
+    - "Rainwater collection (Series 1: Water Without the Grid)"
+    - "Solar and backup power (Series 2: Power Without the Grid)"
+
+# ---------------------------------------------------------------------------------------------
+# Second product: vertical "What If…" science-scenario Shorts, posted Tue/Thu/Sat/Sun (queue: shorts_topics.yaml)
+shorts:
+  enabled: true
+  playlist_title: "What If…"
+  category_id: "28"        # Science & Technology (22 = People & Blogs, 26 = Howto & Style)
+  synthetic_media: true    # "altered or synthetic content" = yes (AI voice + AI images)
+  made_for_kids: false
+  hashtags: ["#Shorts", "#science", "#whatif", "#spaceweather"]
+  min_words: 130           # narration length the script must hit (about 45-55 s)
+  max_words: 160
+  min_beats: 14            # one beat = one shot (a new picture every ~2-3 s)
+  max_beats: 20
+  split_shots_over: 3.6    # a beat longer than this (seconds) gets a second framing so cuts stay fast
+  min_seconds: 30          # QC limits
+  max_seconds: 59.5
+  loudness_lufs: -14
+  fact_check: true         # 1 extra Gemini request: a second pass that corrects shaky claims
+  low_water: 5             # when fewer ideas than this are queued, Gemini suggests new ones
+  ideas_per_refill: 10
+  caption_words: 2         # words per caption flash
+  caption_chars: 14
+  caption_size: 120
+  caption_y: 0.60          # caption centre, as a fraction of the height (clear of the Shorts buttons)
+  lead_in: 0.05
+  tail: 0.8
+  voice:
+    edge_voice: en-US-AndrewNeural   # energetic alternatives: en-US-BrianNeural, en-US-ChristopherNeural, en-US-GuyNeural
+    edge_rate: "+12%"
+    piper_voice: en_US-lessac-medium
+    gap_short: 0.06
+    gap_sentence: 0.14
+  image_style: "3D cartoon render, pixar style, vivid neon and warm cinematic lighting, saturated colors, simple shapes"
+  images:
+    engine: auto           # auto = Stable Diffusion Turbo when installed, else code-drawn scenes; sd; fallback
+    model: stabilityai/sd-turbo   # Stability AI Community License (free incl. commercial use under $1M revenue/yr; register)
+    vae: taesd             # madebyollin/taesd tiny decoder (MIT), ~50x faster on CPU; "full" = the model's own VAE
+    width: 512
+    height: 768            # taller than 768 makes the model duplicate subjects; frames are cropped/zoomed to 9:16
+    character_height: 640  # shots with the cartoon character: shorter canvas, fewer duplicated heads
+    steps: 1
+    threads: 0             # 0 = all CPU cores
+  audio:
+    music_gain: 0.80       # music bed level before ducking (about 8 dB under the voice once ducked)
+    duck_db: 7.0           # how far the music dips under the voice
+    sfx_gain: 0.55
+    sfx_duck_db: 5.0       # SFX dip under the voice too
+    whoosh_gain: 0.35
+    voice_gain: 1.0

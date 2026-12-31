@@ -1,0 +1,2 @@
+# Optional offline voice used only if edge-tts stops working. Installed in its own step so a problem here never blocks a run.
+piper-tts>=1.2
