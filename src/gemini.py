@@ -111,7 +111,9 @@ class Gemini:
                 m = re.search(r'"retryDelay":\s*"(\d+)', r.text)
                 if m:
                     wait = max(wait, int(m.group(1)) + 1)
-                if r.status_code == 429 and ("PerDay" in r.text or "per day" in r.text.lower()):
+                if r.status_code == 429 and search and "billing" in r.text.lower():
+                    raise GeminiError(f"429 Search grounding is not on the free tier for {model}")
+                if r.status_code == 429 and ("PerDay" in r.text or "per day" in r.text.lower() or "billing" in r.text.lower()):
                     raise GeminiError(f"429 daily quota reached for {model}")
                 log.info("gemini %s HTTP %s, retrying in %ss", model, r.status_code, wait)
                 time.sleep(min(wait, 90)); delay *= 2; continue
