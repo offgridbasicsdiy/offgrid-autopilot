@@ -62,7 +62,7 @@ shorts:
   max_beats: 20
   split_shots_over: 3.6    # a beat longer than this (seconds) gets a second framing so cuts stay fast
   min_seconds: 30          # QC limits
-  max_seconds: 59.5
+  max_seconds: 90   # YouTube Shorts can run up to 3 min; scripts aim for ~55 s
   loudness_lufs: -14
   fact_check: true         # 1 extra Gemini request: a second pass that corrects shaky claims
   low_water: 5             # when fewer ideas than this are queued, Gemini suggests new ones
