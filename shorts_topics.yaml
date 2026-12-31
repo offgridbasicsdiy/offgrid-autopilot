@@ -3,45 +3,35 @@
 # description (the app also adds the sources its research finds). When fewer than `low_water` ideas are left, Gemini
 # suggests new ones that don't repeat anything already posted or queued.
 queue:
-- title: What if a Carrington-level solar storm hit Earth today?
-  angle: Flare light in about 8 minutes, radio blackouts, particles hit satellites, the CME arrives about 17-18 hours later,
-    auroras near the tropics, currents in long power lines, transformer damage. Twist - a storm just as strong missed Earth by
-    about a week in July 2012.
-  sources:
-  - title: 'NASA Science: Near Miss - The Solar Superstorm of July 2012'
-    url: https://science.nasa.gov/science-news/science-at-nasa/2014/23jul_superstorm
-  - title: 'NOAA SWPC: Coronal Mass Ejections'
-    url: https://www.swpc.noaa.gov/phenomena/coronal-mass-ejections
-  - title: Carrington Event (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Carrington_Event
 - title: What if the Moon suddenly disappeared?
-  angle: Tides shrink to the smaller solar tides (about a third to half as big), nights get much darker, Earth's tilt can wobble
-    more over very long times, nocturnal animals and coral spawning cues change. Twist - the Moon is already drifting away about
-    3.8 cm a year.
+  angle: Tides shrink to the smaller solar tides (about a third to half as big), nights get much darker, Earth's
+    tilt can wobble more over very long times, nocturnal animals and coral spawning cues change. Twist - the Moon
+    is already drifting away about 3.8 cm a year.
   sources:
   - title: 'NASA: Tides'
     url: https://science.nasa.gov/moon/tides/
   - title: Moon (Wikipedia)
     url: https://en.wikipedia.org/wiki/Moon
 - title: What if Yellowstone's supervolcano erupted?
-  angle: Timeline of a super-eruption - pyroclastic flows near the park, ash falling across much of the US within days, roofs
-    and crops, a few years of global cooling. Twist - scientists say the most likely next eruption is a lava flow, not a super-eruption,
-    and the odds in any year are very low.
+  angle: Timeline of a super-eruption - pyroclastic flows near the park, ash falling across much of the US within
+    days, roofs and crops, a few years of global cooling. Twist - scientists say the most likely next eruption is
+    a lava flow, not a super-eruption, and the odds in any year are very low.
   sources:
   - title: USGS Yellowstone Volcano Observatory FAQs
     url: https://www.usgs.gov/observatories/yvo/faqs
   - title: Supervolcano (Wikipedia)
     url: https://en.wikipedia.org/wiki/Supervolcano
 - title: What if Earth stopped spinning?
-  angle: If it stopped suddenly, everything not bolted to the bedrock keeps moving east at up to about 1,600 km per hour at the
-    equator, oceans surge toward the poles, a day becomes a year long. Twist - Earth's spin really is slowing, days get longer by
-    about 1.7 milliseconds per century.
+  angle: If it stopped suddenly, everything not bolted to the bedrock keeps moving east at up to about 1,600 km
+    per hour at the equator, oceans surge toward the poles, a day becomes a year long. Twist - Earth's spin really
+    is slowing, days get longer by about 1.7 milliseconds per century.
   sources:
   - title: Earth's rotation (Wikipedia)
     url: https://en.wikipedia.org/wiki/Earth%27s_rotation
 - title: What if the power grid went down for a whole year?
-  angle: First hours - no lights, phones on backup; day 1-3 - water pressure and fuel pumps fail, food spoils; week 1 - cell
-    towers die, cold or heat; months - supply chains. Twist - real blackouts like 2003 and Texas 2021 show how fast it cascades.
+  angle: First hours - no lights, phones on backup; day 1-3 - water pressure and fuel pumps fail, food spoils; week
+    1 - cell towers die, cold or heat; months - supply chains. Twist - real blackouts like 2003 and Texas 2021 show
+    how fast it cascades.
   sources:
   - title: 'Ready.gov: Power Outages'
     url: https://www.ready.gov/power-outages
@@ -50,110 +40,118 @@ queue:
   - title: 2021 Texas power crisis (Wikipedia)
     url: https://en.wikipedia.org/wiki/2021_Texas_power_crisis
 - title: What if a high-altitude EMP went off over North America?
-  angle: How a nuclear burst high above the atmosphere makes an electromagnetic pulse (E1, E2, E3), which electronics are at risk,
-    why the grid is the weak point. Twist - in 1962 Starfish Prime knocked out streetlights in Hawaii about 1,400 km away.
+  angle: How a nuclear burst high above the atmosphere makes an electromagnetic pulse (E1, E2, E3), which electronics
+    are at risk, why the grid is the weak point. Twist - in 1962 Starfish Prime knocked out streetlights in Hawaii
+    about 1,400 km away.
   sources:
   - title: Starfish Prime (Wikipedia)
     url: https://en.wikipedia.org/wiki/Starfish_Prime
   - title: Electromagnetic pulse (Wikipedia)
     url: https://en.wikipedia.org/wiki/Electromagnetic_pulse
 - title: What if the Sun went out for a week?
-  angle: We wouldn't know for about 8 minutes, then darkness; temperatures fall day by day but oceans hold heat so a week is survivable
-    for most; photosynthesis stops. Twist - the Moon and planets would vanish too, because they only shine with reflected sunlight.
+  angle: We wouldn't know for about 8 minutes, then darkness; temperatures fall day by day but oceans hold heat
+    so a week is survivable for most; photosynthesis stops. Twist - the Moon and planets would vanish too, because
+    they only shine with reflected sunlight.
   sources:
   - title: 'NASA: Sun Facts'
     url: https://science.nasa.gov/sun/facts/
   - title: Sun (Wikipedia)
     url: https://en.wikipedia.org/wiki/Sun
 - title: What if the Gulf Stream system (AMOC) collapsed?
-  angle: The Atlantic overturning circulation carries heat north; if it shut down, northwest Europe would cool sharply, sea level
-    rises on the US East Coast, tropical rain belts shift. It would take years to decades, not a day. Twist - some studies say it
-    is at its weakest in over a thousand years, but timing is uncertain.
+  angle: The Atlantic overturning circulation carries heat north; if it shut down, northwest Europe would cool sharply,
+    sea level rises on the US East Coast, tropical rain belts shift. It would take years to decades, not a day.
+    Twist - some studies say it is at its weakest in over a thousand years, but timing is uncertain.
   sources:
   - title: Atlantic meridional overturning circulation (Wikipedia)
     url: https://en.wikipedia.org/wiki/Atlantic_meridional_overturning_circulation
   - title: Ditlevsen and Ditlevsen 2023, Nature Communications
     url: https://www.nature.com/articles/s41467-023-39810-w
 - title: What if a dinosaur-killer asteroid hit today?
-  angle: A roughly 10 km asteroid like Chicxulub - the blast, a megatsunami, debris re-entering and heating the sky, soot blocking
-    sunlight for years. Twist - NASA's DART mission already proved we can nudge an asteroid's orbit.
+  angle: A roughly 10 km asteroid like Chicxulub - the blast, a megatsunami, debris re-entering and heating the
+    sky, soot blocking sunlight for years. Twist - NASA's DART mission already proved we can nudge an asteroid's
+    orbit.
   sources:
   - title: 'NASA: Planetary Defense'
     url: https://science.nasa.gov/planetary-defense/
   - title: Chicxulub crater (Wikipedia)
     url: https://en.wikipedia.org/wiki/Chicxulub_crater
 - title: What if Earth's magnetic field flipped?
-  angle: A reversal takes centuries to thousands of years; the field weakens, auroras appear at low latitudes, satellites and
-    grids get more space-weather exposure, compasses get confusing. Twist - it has flipped hundreds of times; the last full flip
-    was about 780,000 years ago.
+  angle: A reversal takes centuries to thousands of years; the field weakens, auroras appear at low latitudes, satellites
+    and grids get more space-weather exposure, compasses get confusing. Twist - it has flipped hundreds of times;
+    the last full flip was about 780,000 years ago.
   sources:
   - title: Geomagnetic reversal (Wikipedia)
     url: https://en.wikipedia.org/wiki/Geomagnetic_reversal
 - title: What if all the ice on Earth melted?
-  angle: Sea level would rise by roughly 70 meters (about 230 feet), coastlines redraw, cities like Miami and Shanghai underwater.
-    It would take thousands of years. Twist - most of that water is in Antarctica.
+  angle: Sea level would rise by roughly 70 meters (about 230 feet), coastlines redraw, cities like Miami and Shanghai
+    underwater. It would take thousands of years. Twist - most of that water is in Antarctica.
   sources:
   - title: 'USGS: How would sea level change if all glaciers melted?'
     url: https://www.usgs.gov/faqs/how-would-sea-level-change-if-all-glaciers-melted
 - title: What if GPS stopped working for a month?
-  angle: Not just maps - GPS timing keeps cell networks, banks and power grids in sync; first hours fine (backup clocks), days
-    later drift, shipping and aviation fall back to old methods. Twist - each GPS satellite carries atomic clocks that must be
-    corrected for Einstein's relativity.
+  angle: Not just maps - GPS timing keeps cell networks, banks and power grids in sync; first hours fine (backup
+    clocks), days later drift, shipping and aviation fall back to old methods. Twist - each GPS satellite carries
+    atomic clocks that must be corrected for Einstein's relativity.
   sources:
   - title: Global Positioning System (Wikipedia)
     url: https://en.wikipedia.org/wiki/Global_Positioning_System
 - title: What if space junk started a chain reaction (Kessler syndrome)?
-  angle: One collision makes thousands of fragments that hit other satellites; low orbits fill with debris moving about 28,000 km/h;
-    weather, GPS and internet satellites at risk. Twist - the 2009 Iridium-Kosmos collision really happened.
+  angle: One collision makes thousands of fragments that hit other satellites; low orbits fill with debris moving
+    about 28,000 km/h; weather, GPS and internet satellites at risk. Twist - the 2009 Iridium-Kosmos collision really
+    happened.
   sources:
   - title: 'NASA Orbital Debris Program Office: FAQ'
     url: https://orbitaldebris.jsc.nasa.gov/faq/
   - title: Kessler syndrome (Wikipedia)
     url: https://en.wikipedia.org/wiki/Kessler_syndrome
 - title: What if a Tunguska-sized space rock exploded over a city?
-  angle: An airburst a few kilometers up, the flash, the shock wave flattening buildings over a huge area. Twist - in 1908 one flattened
-    about 2,000 square kilometers of Siberian forest, and in 2013 Chelyabinsk injured about 1,500 people mostly from broken glass.
+  angle: An airburst a few kilometers up, the flash, the shock wave flattening buildings over a huge area. Twist
+    - in 1908 one flattened about 2,000 square kilometers of Siberian forest, and in 2013 Chelyabinsk injured about
+    1,500 people mostly from broken glass.
   sources:
   - title: Tunguska event (Wikipedia)
     url: https://en.wikipedia.org/wiki/Tunguska_event
 - title: What if we had another year without a summer?
-  angle: A big volcanic eruption puts sulfur high in the atmosphere, sunlight dims, summer frosts and crop failures follow. Twist
-    - it happened in 1816 after Tambora erupted in 1815, with snow in New England in June.
+  angle: A big volcanic eruption puts sulfur high in the atmosphere, sunlight dims, summer frosts and crop failures
+    follow. Twist - it happened in 1816 after Tambora erupted in 1815, with snow in New England in June.
   sources:
   - title: Year Without a Summer (Wikipedia)
     url: https://en.wikipedia.org/wiki/Year_Without_a_Summer
   - title: 1815 eruption of Mount Tambora (Wikipedia)
     url: https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora
 - title: What if a magnitude 9 earthquake hit the Pacific Northwest?
-  angle: The Cascadia subduction zone - minutes of shaking, a tsunami reaching the coast in about 15-30 minutes, bridges and roads
-    cut. Twist - the last one was in January 1700, and Japan recorded its tsunami.
+  angle: The Cascadia subduction zone - minutes of shaking, a tsunami reaching the coast in about 15-30 minutes,
+    bridges and roads cut. Twist - the last one was in January 1700, and Japan recorded its tsunami.
   sources:
   - title: Cascadia subduction zone (Wikipedia)
     url: https://en.wikipedia.org/wiki/Cascadia_subduction_zone
 - title: What if the New Madrid earthquakes happened again?
-  angle: Middle of the US, far from plate edges; 1811-1812 quakes made the Mississippi appear to run backward and rang church bells
-    far away. Today - bridges, pipelines, the shaking travels far in old hard rock. Twist - shaking was felt about 1,000 km away.
+  angle: Middle of the US, far from plate edges; 1811-1812 quakes made the Mississippi appear to run backward and
+    rang church bells far away. Today - bridges, pipelines, the shaking travels far in old hard rock. Twist - shaking
+    was felt about 1,000 km away.
   sources:
   - title: 1811-12 New Madrid earthquakes (Wikipedia)
     url: https://en.wikipedia.org/wiki/1811%E2%80%9312_New_Madrid_earthquakes
 - title: What if all the insects disappeared?
-  angle: Pollination of many fruits and vegetables collapses, birds and fish lose food, dead stuff stops breaking down. Wind-pollinated
-    grains like wheat and rice would survive. Twist - studies report big insect declines in some regions already.
+  angle: Pollination of many fruits and vegetables collapses, birds and fish lose food, dead stuff stops breaking
+    down. Wind-pollinated grains like wheat and rice would survive. Twist - studies report big insect declines in
+    some regions already.
   sources:
   - title: Decline in insect populations (Wikipedia)
     url: https://en.wikipedia.org/wiki/Decline_in_insect_populations
   - title: Pollination (Wikipedia)
     url: https://en.wikipedia.org/wiki/Pollination
 - title: What if a gamma-ray burst hit Earth?
-  angle: A burst from a nearby dying star could strip much of the ozone layer, letting strong UV reach the ground for years. Twist
-    - some scientists have proposed one may have triggered the Ordovician mass extinction about 450 million years ago (a hypothesis,
-    not proven).
+  angle: A burst from a nearby dying star could strip much of the ozone layer, letting strong UV reach the ground
+    for years. Twist - some scientists have proposed one may have triggered the Ordovician mass extinction about
+    450 million years ago (a hypothesis, not proven).
   sources:
   - title: Gamma-ray burst (Wikipedia)
     url: https://en.wikipedia.org/wiki/Gamma-ray_burst
 - title: What if a Dust Bowl-level drought hit the Great Plains again?
-  angle: Years of drought plus plowed soil - black blizzards, crop failures, wells dropping. Today - irrigation and aquifers buffer
-    it, but the Ogallala aquifer is being drawn down. Twist - one 1934 dust storm carried dust all the way to the East Coast.
+  angle: Years of drought plus plowed soil - black blizzards, crop failures, wells dropping. Today - irrigation
+    and aquifers buffer it, but the Ogallala aquifer is being drawn down. Twist - one 1934 dust storm carried dust
+    all the way to the East Coast.
   sources:
   - title: Dust Bowl (Wikipedia)
     url: https://en.wikipedia.org/wiki/Dust_Bowl
