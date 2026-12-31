@@ -65,7 +65,7 @@
     }
   ],
   "gemini_requests": {
-    "2026-12-31": 3
+    "2026-12-31": 6
   },
   "shorts": [
     {
@@ -74,6 +74,18 @@
       "video_id": "5QnRqXkLCSc",
       "url": "https://youtube.com/shorts/5QnRqXkLCSc",
       "published": "2026-12-31T13:54Z",
+      "privacy": "public",
+      "publish_at": null,
+      "playlist_id": "PLRDgvdroMNpc",
+      "images": "sd-turbo",
+      "by": "autopilot"
+    },
+    {
+      "topic": "What if the Moon suddenly disappeared?",
+      "title": "What If the Moon Suddenly Disappeared? #Shorts",
+      "video_id": "77yjbGZPZao",
+      "url": "https://youtube.com/shorts/77yjbGZPZao",
+      "published": "2026-12-31T23:48Z",
       "privacy": "public",
       "publish_at": null,
       "playlist_id": "PLRDgvdroMNpc",

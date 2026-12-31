@@ -3,15 +3,6 @@
 # description (the app also adds the sources its research finds). When fewer than `low_water` ideas are left, Gemini
 # suggests new ones that don't repeat anything already posted or queued.
 queue:
-- title: What if the Moon suddenly disappeared?
-  angle: Tides shrink to the smaller solar tides (about a third to half as big), nights get much darker, Earth's
-    tilt can wobble more over very long times, nocturnal animals and coral spawning cues change. Twist - the Moon
-    is already drifting away about 3.8 cm a year.
-  sources:
-  - title: 'NASA: Tides'
-    url: https://science.nasa.gov/moon/tides/
-  - title: Moon (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Moon
 - title: What if Yellowstone's supervolcano erupted?
   angle: Timeline of a super-eruption - pyroclastic flows near the park, ash falling across much of the US within
     days, roofs and crops, a few years of global cooling. Twist - scientists say the most likely next eruption is
