@@ -36,7 +36,7 @@ gemini:
   temperature: 0.7
   # Safety cap shared by BOTH products (long videos + Shorts), counted per Google day in published.json.
   # Normal use: 2-4 requests on a long-video day, 3-4 on a Short day (+1 when a new series / new Shorts ideas are planned).
-  daily_request_cap: 15
+  daily_request_cap: 22
 
 photos:
   order: [pexels, wikimedia, openverse]   # pexels needs PEXELS_API_KEY; the other two need no key
@@ -48,7 +48,7 @@ series:
     - "Solar and backup power (Series 2: Power Without the Grid)"
 
 # ---------------------------------------------------------------------------------------------
-# Second product: vertical "What If…" science-scenario Shorts, posted Tue/Thu/Sat/Sun (queue: shorts_topics.yaml)
+# Second product: vertical "What If…" science-scenario Shorts, posted twice a day (6 AM + 4 PM Mountain) (queue: shorts_topics.yaml)
 shorts:
   enabled: true
   playlist_title: "What If…"
