@@ -131,7 +131,7 @@ class TestCaptionsAndPlan(unittest.TestCase):
 class TestQueue(unittest.TestCase):
     def test_seed_queue(self):
         q = yaml.safe_load(open(os.path.join(ROOT, "shorts_topics.yaml")))
-        self.assertGreaterEqual(len(q["queue"]), 20)
+        self.assertIsInstance(q["queue"], list)  # shrinks as Shorts post; the app refills it itself
         for t in q["queue"]:
             self.assertTrue(t["title"].lower().startswith("what if"))
             self.assertTrue(t["sources"] and all(x["url"].startswith("https://") for x in t["sources"]))
