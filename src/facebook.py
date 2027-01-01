@@ -16,7 +16,7 @@ log = logging.getLogger("autopilot")
 
 def _cfg(cfg):
     fb = (cfg or {}).get("facebook", {}) or {}
-    return dict(enabled=fb.get("enabled", True), version=fb.get("api_version", "v24.0"),
+    return dict(enabled=fb.get("enabled", True), version=fb.get("api_version", "v27.0"),
                 shorts_as_reels=fb.get("shorts_as_reels", True), long_videos=fb.get("long_videos", True))
 
 
