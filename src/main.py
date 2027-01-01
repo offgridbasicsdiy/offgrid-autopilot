@@ -203,6 +203,9 @@ def _run(args):
         result.update(res, url=f"https://youtu.be/{res['video_id']}")
         with open(os.path.join(ep_dir, "fb_post.txt"), "w") as f:
             f.write(meta["fb_post"] + f"\n\n▶️ {result['url']}\n")
+        stage("facebook")
+        from .facebook import post_video
+        result.update(post_video(os.path.join(ep_dir, "final.mp4"), meta["title"], meta["fb_post"] + f"\n\n▶️ Watch on YouTube: {result['url']}", cfg))
         stage("save state")
         T.mark_published(tq, pub, topic, res)
         log.info("PUBLISHED %s (%s)%s", result["url"], res["privacy"], f", goes public {res['publish_at']}" if res.get("publish_at") else "")

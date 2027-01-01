@@ -96,3 +96,11 @@ shorts:
     sfx_duck_db: 5.0       # SFX dip under the voice too
     whoosh_gain: 0.35
     voice_gain: 1.0
+
+# ---------------------------------------------------------------------------------------------
+# Facebook Page posting (free). Needs the GitHub secret FB_PAGE_TOKEN; without it this is skipped.
+facebook:
+  enabled: true
+  api_version: v24.0
+  shorts_as_reels: true    # Shorts -> Page Reels
+  long_videos: true        # long videos -> Page videos (with the YouTube link)

@@ -109,6 +109,8 @@ jobs:
         continue-on-error: true
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
         run: python -c "from src.shorts.images import model_dir, TAESD, TAESD_FILES; model_dir(); model_dir(TAESD, files=TAESD_FILES)"
 
       - name: Save the image model cache (Shorts)

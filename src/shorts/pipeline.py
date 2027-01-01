@@ -281,6 +281,11 @@ def _run(args, cfg, stage, topic, q, pub, gemini, ep_dir, budget_end):
         from ..upload import publish_short
         up = publish_short(ep_dir, meta, cfg, pub.get("playlists"))
         result.update(up, url=f"https://youtube.com/shorts/{up['video_id']}")
+        stage("facebook")
+        from ..facebook import post_reel
+        fb_desc = meta["title"].replace(" #Shorts", "") + "\n\n" + (script.get("summary") or script.get("hook", "")) + \
+            f"\n\nFull Short on YouTube: {result['url']}\n\n" + " ".join(h for h in cfg["shorts"].get("hashtags", []) if h.lower() != "#shorts")
+        result.update(post_reel(os.path.join(ep_dir, "final.mp4"), fb_desc, cfg))
         stage("save state")
         ST.mark_published(q, pub, topic, dict(up, title=meta["title"], images=res["engine"], playlist_title=pl_title))
         log.info("PUBLISHED %s (%s)", result["url"], up["privacy"])
