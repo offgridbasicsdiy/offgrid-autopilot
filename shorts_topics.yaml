@@ -3,13 +3,6 @@
 # description (the app also adds the sources its research finds). When fewer than `low_water` ideas are left, Gemini
 # suggests new ones that don't repeat anything already posted or queued.
 queue:
-- title: What if Earth stopped spinning?
-  angle: If it stopped suddenly, everything not bolted to the bedrock keeps moving east at up to about 1,600 km
-    per hour at the equator, oceans surge toward the poles, a day becomes a year long. Twist - Earth's spin really
-    is slowing, days get longer by about 1.7 milliseconds per century.
-  sources:
-  - title: Earth's rotation (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Earth%27s_rotation
 - title: What if the power grid went down for a whole year?
   angle: First hours - no lights, phones on backup; day 1-3 - water pressure and fuel pumps fail, food spoils; week
     1 - cell towers die, cold or heat; months - supply chains. Twist - real blackouts like 2003 and Texas 2021 show

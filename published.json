@@ -80,7 +80,7 @@
   ],
   "gemini_requests": {
     "2026-12-31": 6,
-    "2027-01-01": 8
+    "2027-01-01": 11
   },
   "shorts": [
     {
@@ -113,6 +113,18 @@
       "video_id": "vxs5BNmroCw",
       "url": "https://youtube.com/shorts/vxs5BNmroCw",
       "published": "2027-01-01T14:27Z",
+      "privacy": "public",
+      "publish_at": null,
+      "playlist_id": "PLRDgvdroMNpc",
+      "images": "sd-turbo",
+      "by": "autopilot"
+    },
+    {
+      "topic": "What if Earth stopped spinning?",
+      "title": "What If Earth Stopped Spinning? #Shorts",
+      "video_id": "TpHeurBE8Vc",
+      "url": "https://youtube.com/shorts/TpHeurBE8Vc",
+      "published": "2027-01-01T23:27Z",
       "privacy": "public",
       "publish_at": null,
       "playlist_id": "PLRDgvdroMNpc",
