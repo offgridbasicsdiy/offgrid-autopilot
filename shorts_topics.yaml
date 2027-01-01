@@ -3,15 +3,6 @@
 # description (the app also adds the sources its research finds). When fewer than `low_water` ideas are left, Gemini
 # suggests new ones that don't repeat anything already posted or queued.
 queue:
-- title: What if Yellowstone's supervolcano erupted?
-  angle: Timeline of a super-eruption - pyroclastic flows near the park, ash falling across much of the US within
-    days, roofs and crops, a few years of global cooling. Twist - scientists say the most likely next eruption is
-    a lava flow, not a super-eruption, and the odds in any year are very low.
-  sources:
-  - title: USGS Yellowstone Volcano Observatory FAQs
-    url: https://www.usgs.gov/observatories/yvo/faqs
-  - title: Supervolcano (Wikipedia)
-    url: https://en.wikipedia.org/wiki/Supervolcano
 - title: What if Earth stopped spinning?
   angle: If it stopped suddenly, everything not bolted to the bedrock keeps moving east at up to about 1,600 km
     per hour at the equator, oceans surge toward the poles, a day becomes a year long. Twist - Earth's spin really
