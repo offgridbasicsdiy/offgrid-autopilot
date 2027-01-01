@@ -1,6 +1,7 @@
 {
   "playlists": {
-    "What If…": "PLRDgvdroMNpc"
+    "What If…": "PLRDgvdroMNpc",
+    "Power Without the Grid": "PLftsIzLPXqmA"
   },
   "videos": [
     {
@@ -62,10 +63,24 @@
       "url": "https://youtu.be/mIRwAQBhyeI",
       "published": "2026-12",
       "by": "manual"
+    },
+    {
+      "series_number": 2,
+      "series_name": "Power Without the Grid",
+      "episode": 2,
+      "title": "How Much Solar Do You Need? 3 Ways to Size It",
+      "video_id": "OG4JiU92OkU",
+      "url": "https://youtu.be/OG4JiU92OkU",
+      "published": "2027-01-01T14:08Z",
+      "privacy": "public",
+      "publish_at": null,
+      "playlist_id": "PLftsIzLPXqmA",
+      "by": "autopilot"
     }
   ],
   "gemini_requests": {
-    "2026-12-31": 6
+    "2026-12-31": 6,
+    "2027-01-01": 8
   },
   "shorts": [
     {
